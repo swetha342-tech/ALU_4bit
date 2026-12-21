@@ -52,6 +52,9 @@ The design was verified using a Verilog testbench.
 | 1111 | 0000 | 1 | 10000 |
 
 **Result:** All 7 test cases produced the expected outputs.
+## waveform
+<img width="1870" height="425" alt="image" src="https://github.com/user-attachments/assets/b60dab93-c8e7-4674-ab22-34e1774b3b80" />
+
 
 ## How to Run
 
